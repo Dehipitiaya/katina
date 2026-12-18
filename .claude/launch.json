@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "katina-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "katina", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}
